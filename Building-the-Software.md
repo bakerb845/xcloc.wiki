@@ -18,6 +18,7 @@ To build it is required that one have
 To build the fully parallel software one must additionally obtain
 
 - Message Passing Interface v3.  Recommended free versions are [MPICH](https://www.mpich.org/) and [OpenMPI](https://www.open-mpi.org/).  The Fortran 2008 bindings must be available.
+- [Python3](https://www.python.org/) and [ctypes](https://docs.python.org/3/library/ctypes.html).
 
 ## Downloading the Software
 
