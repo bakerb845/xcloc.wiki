@@ -45,7 +45,7 @@ After xcloc has been initialized and the travel time tables set the algorithm is
 
 where signalMatrix is a [nsignals x npts] matrix of signals.   Note, if there is a data drop-out or loss of telemetry it is simpler to set the dead trace to a value of 0 rather than re-initialize xcloc.  
 
-### Compute 
+### Process the data window 
 
 Now that the signals for this data window are set
 
