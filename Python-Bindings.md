@@ -14,7 +14,7 @@ TODO: There is currently no setup.py!
 
 ## An Example
 
-Python is by far the easiest way to learn how to use xcloc.  Here, a 2D earthquake location example presented.  In principle, there are only ? steps. 
+Python is by far the easiest way to learn how to use xcloc.  Here, a 2D earthquake location example presented.  In principle, there are only a steps which are highlighted below.  The full script can be obtained from <https://github.com/bakerb845/xcloc/blob/master/python/example/example.py>.
 
 ### Initialize xcloc
 
