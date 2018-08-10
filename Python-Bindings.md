@@ -47,15 +47,14 @@ where signalMatrix is a [nsignals x npts] matrix of signals.   Note, if there is
 
 ### Compute 
 
-Now that the signals for this data window are set xcloc will
+Now that the signals for this data window are set
 
+    xcloc.compute()
+
+will
 1. Compute the phase-correlograms.
 2. Compute the envelopes of the phase-correlograms.
 3. Migrate the envelope of the phase-correlograms.
-
-by calling
-
-    xcloc.compute()
 
 ### Get the result
 
