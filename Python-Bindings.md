@@ -10,7 +10,41 @@ After installing xcloc and setting the LD\_LIBRARY\_PATH in one's bashrc, e.g,.
 
 one can should now be ready to use the Python bindings.
 
+TODO: There is currently no setup.py!  
 
+## An Example
 
+Python is by far the easiest way to learn how to use xcloc.  Here, a 2D earthquake location example presented.  In principle, there are only ? steps. 
+
+### Initialize xcloc
+
+The first task is to initialize the xcloc Python class.  This can be done by 
+
+     from xcloc import xcloc
+     xcloc = xcloc()
+     xcloc.initialize(dt, npts, ngrd, nsignals=nsignals)
+
+where dt is the the sampling period in seconds, npts is the number of points in the input signals, nsignals defines the number signals, and ngrd defines the number of grid points in the resulting image.  In this case, there will be (nsignals*(nsignals - 1))/2 correlation pairs.  It is also possible to specify a table of correlation pairs.
+
+Initialization should be done only once at program startup as initialization is a fairly expensive task.  If, for whatever reason, the initialization parameters must be changed it is recommended to call xcloc.finalize() and re-initialize.
+
+### Set the travel time fields
+
+After xcloc has been initialized one needs to set the travel time fields that will be used in correlation.  All travel time fields must be set prior to migrating and internal checking will prevent program failure by requiring the max differential travel time not exceed the length of the correlograms.  
+
+    for i in range(nsignals):
+        xcloc.setTable(i, t)
+
+where i is the signal number and t is the travel times from the receiver to all [ngrd] grid points.
+
+### Set the signals
+
+After xcloc has been initialized one can set the signals that will be cross-correlated and whose correlograms will subsequently be migrated by 
+
+    xcloc.setSignals(signalMatrix)
+
+where signalMatrix is a [nsignals x npts] matrix of signals.  
+
+### 
 
 
