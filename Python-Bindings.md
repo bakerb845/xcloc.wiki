@@ -35,16 +35,26 @@ After xcloc has been initialized one needs to set the travel time fields that wi
     for i in range(nsignals):
         xcloc.setTable(i, t)
 
-where i is the signal number and t is the travel times from the receiver to all [ngrd] grid points.
+where i is the signal number and t is the travel times from the receiver to all [ngrd] grid points.  One should only need to set the travel time tables once.  
 
 ### Set the signals
 
-After xcloc has been initialized one can set the signals that will be cross-correlated and whose correlograms will subsequently be migrated by 
+After xcloc has been initialized and the travel time tables set the algorithm is in a position to begin processing windows of data.  One can set the signals in a window that will be cross-correlated and whose correlograms will subsequently be migrated by 
 
     xcloc.setSignals(signalMatrix)
 
-where signalMatrix is a [nsignals x npts] matrix of signals.  
+where signalMatrix is a [nsignals x npts] matrix of signals.   Note, if there is a data drop-out or loss of telemetry it is simpler to set the dead trace to a value of 0 rather than re-initialize xcloc.  
 
-### 
+### Compute 
+
+Now that the signals for this data window are set xcloc will
+
+1. Compute the phase-correlograms.
+2. Compute the envelopes of the phase-correlograms.
+3. Migrate the envelope of the phase-correlograms.
+
+by calling
+
+    xcloc.compute()
 
 
