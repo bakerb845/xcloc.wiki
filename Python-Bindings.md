@@ -57,4 +57,20 @@ by calling
 
     xcloc.compute()
 
+### Get the result
+
+The diffraction stack migration image of the correlograms can be obtained by
+
+    image = xcloc.getImage()
+
+However, in some instances this image may be extraneous and the maximum (most likely grid index corresponding to an earthquake) can be extracted with
+
+    maxIndex, maxValue = xcloc.getImageMax()
+
+### Freeing the module
+
+After the processing is complete for all time windows one should free the memory and reset xcloc by specifying
+
+    xcloc.finalize()
+
 
