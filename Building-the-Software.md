@@ -1,6 +1,6 @@
 # Building
 
-Before continuing, understand that this code is intended to run on Intel hardware.  It likely could see a performance boost with coprocessors.  However, the idea of porting to a GPU is daunting and I instead would prefer to run the code on a Xeon Phi first to confirm my suspicions before writing that mountain of kernel code.  Given this the Intel build instructions are discussed.
+Before continuing, understand that the code is intended to run on Intel hardware.  The code should compile on AMD and Power8 x86\_64 processors but run sub-optimally.  It likely the algorithm would realize a performance boost with coprocessors.  However, the task of porting to a GPU is daunting and I'll only do this if there is sufficient interest.  
 
 ## Prerequisites
 
