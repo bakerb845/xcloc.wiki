@@ -4,11 +4,11 @@ Python3 bindings are available to interface to the xcloc library.  Unless the li
 
 ## Getting Started
 
-After installing xcloc and setting the LD\_LIBRARY\_PATH in one's bashrc, e.g,.
+After installing xcloc and setting the LD\_LIBRARY\_PATH in the bashrc, e.g,.
 
     LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:/path/to/xcloc/lib
 
-one can should now be ready to use the Python bindings.
+one should now be ready to use the Python bindings.
 
 TODO: There is currently no setup.py!  
 
