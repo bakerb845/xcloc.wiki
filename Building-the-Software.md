@@ -57,8 +57,8 @@ In this section the simplest example of compiling with GCC and without MPI is pr
     -DCMAKE_INSTALL_PREFIX=./ \
     -DCMAKE_C_COMPILER=gcc \
     -DCMAKE_Fortran_COMPILER=gfortran \
-    -DCMAKE_C_FLAGS="-g -O2 -fopenmp -Wall -std=c11" \
-    -DCMAKE_Fortran_FLAGS="-g -O2 -fopenmp -fbounds-check -Wall -m64" \
+    -DCMAKE_C_FLAGS="-g -O2 -Wall -std=c11" \
+    -DCMAKE_Fortran_FLAGS="-g -O2 -fbounds-check -Wall -m64" \
     -DMKL_INCLUDE_DIR=/opt/intel/mkl/include \
     -DMKL_LIBRARY="-Wl,--start-group ${MKL_LIB_ROOT}/libmkl_gf_lp64.a ${MKL_LIB_ROOT}/libmkl_sequential.a ${MKL_LIB_ROOT}/libmkl_core.a -Wl,--end-group" \
     -DIPP_INCLUDE_DIR=/opt/intel/ipp/include \
@@ -95,8 +95,8 @@ In this section OpenMPI is introduced to the build.  It is important to observed
     -DCMAKE_INSTALL_PREFIX=./ \
     -DCMAKE_C_COMPILER=gcc \
     -DCMAKE_Fortran_COMPILER=gfortran \
-    -DCMAKE_C_FLAGS="-g -O2 -fopenmp -Wall -std=c11" \
-    -DCMAKE_Fortran_FLAGS="-g -O2 -fopenmp -fbounds-check -Wall -m64" \
+    -DCMAKE_C_FLAGS="-g -O2 -Wall -std=c11" \
+    -DCMAKE_Fortran_FLAGS="-g -O2 -fbounds-check -Wall -m64" \
     -DXCLOC_USE_MPI=TRUE \
     -DMKL_INCLUDE_DIR=/opt/intel/mkl/include \
     -DMKL_LIBRARY="-Wl,--start-group ${MKL_LIB_ROOT}/libmkl_gf_lp64.a ${MKL_LIB_ROOT}/libmkl_sequential.a ${MKL_LIB_ROOT}/libmkl_core.a -Wl,--end-group" \
