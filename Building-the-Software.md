@@ -33,7 +33,7 @@ In the directory of your choosing the software and documentation can be obtained
 
 I find that the most efficient way to configure CMake is with a script.  Here, multiple examples scripts are presented that, ideally, can be modified to match the details of your system. 
 
-### Serial GCC Build
+### Serial Configuration With GNU Compilers
 
 In this section the simplest example of compiling with GCC and without MPI is presented.  This may be useful for experimentation purposes. 
 
@@ -69,7 +69,7 @@ In this section the simplest example of compiling with GCC and without MPI is pr
     -DXML2_INCLUDE_DIR=/usr/include/libxml2 \
     -DXML2_LIBRARY=/usr/lib/x86_64-linux-gnu/libxml2.so
 
-### MPI and Configuring With GNU Compilers
+### Parallel (MPI) Configuration With GNU Compilers
 
 In this section OpenMPI is introduced to the build.  It is important to observed that the XCLOC\_USE\_MPI flag must be toggled.
 
@@ -109,7 +109,7 @@ In this section OpenMPI is introduced to the build.  It is important to observed
     -DXML2_INCLUDE_DIR=/usr/include/libxml2 \
     -DXML2_LIBRARY=/usr/lib/x86_64-linux-gnu/libxml2.so
 
-### Configuring With the Intel Compilers
+### Parallel (MPI) Configuration With Intel Compilers
 
 In this section an example configuration script using the Intel compiler suite is used.  Commercial compilers, particularly with respect to Fortran, can squeeze a little more performance out of hardware.  
 
