@@ -67,8 +67,7 @@ In this section the simplest example of compiling with GCC and without MPI is pr
     -DH5_C_INCLUDE_DIR=/home/bakerb25/C/hdf5-1.10.1_intel/include \
     -DH5_LIBRARY=/home/bakerb25/C/hdf5-1.10.1_intel/lib/libhdf5.so \
     -DXML2_INCLUDE_DIR=/usr/include/libxml2 \
-    -DXML2_LIBRARY=/usr/lib/x86_64-linux-gnu/libxml2.so \
-    -DADVISOR_INCLUDE_DIR=/opt/intel/advisor/include
+    -DXML2_LIBRARY=/usr/lib/x86_64-linux-gnu/libxml2.so
 
 ### MPI and Configuring With GNU Compilers
 
