@@ -1,6 +1,6 @@
 # Building
 
-Before continuing, understand that the code is intended to run on Intel hardware.  The code should compile on AMD but run sub-optimally.  It's doubtful the code will build on Power9.  It likely the algorithm would realize a performance boost with coprocessors.  However, the task of porting to a GPU is daunting and I'll only do this if there is sufficient interest.  
+Before continuing, understand that the code is intended to run on Intel hardware.  The code should compile on AMD but run sub-optimally and it's doubtful the code will build on Power9.  It likely the algorithm would realize a performance boost with coprocessors.  However, the task of porting to a GPU is daunting and I'll only do this if there is sufficient interest.  
 
 ## Prerequisites
 
