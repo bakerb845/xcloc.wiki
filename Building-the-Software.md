@@ -7,8 +7,8 @@ Before continuing, understand that the code is intended to run on Intel hardware
 To build it is required that one have 
 
 - [CMake](https://cmake.org/) version at least 2.6
-- A fully C11 compliant C compiler.
-- A fully Fortran2008 compliant Fortran compiler.
+- A fully C11 compliant C compiler with [OpenMP 4](https://www.openmp.org/).
+- A fully Fortran2008 compliant Fortran compiler with [OpenMP 4](https://www.openmp.org/).
 - [Intel MKL](https://software.intel.com/en-us/mkl)
 - [Intel Performance Primitives](https://software.intel.com/en-us/intel-ipp)
 - [HDF5](https://support.hdfgroup.org/HDF5/)
