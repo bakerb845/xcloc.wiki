@@ -12,7 +12,7 @@ To build it is required that one have
 - [Intel MKL](https://software.intel.com/en-us/mkl)
 - [Intel Performance Primitives](https://software.intel.com/en-us/intel-ipp)
 - [HDF5](https://support.hdfgroup.org/HDF5/)
-- [xml2](http://xmlsoft.org/) 
+- [libxml2](http://xmlsoft.org/) 
 
 To build the fully parallel software one must additionally obtain
 
