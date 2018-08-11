@@ -13,11 +13,12 @@ To build it is required that one have
 - [Intel Performance Primitives](https://software.intel.com/en-us/intel-ipp)
 - [HDF5](https://support.hdfgroup.org/HDF5/)
 - [libxml2](http://xmlsoft.org/) 
-- [iniparser](https://github.com/ndevilla/iniparser)
 
 To build the fully parallel software one must additionally obtain
 
 - Message Passing Interface v3.  Recommended free versions are [MPICH](https://www.mpich.org/) and [OpenMPI](https://www.open-mpi.org/).  The Fortran 2008 bindings must be available.
+
+To use the Python bindings one must be obtain 
 - [Python3](https://www.python.org/) and [ctypes](https://docs.python.org/3/library/ctypes.html).
 
 ## Downloading the Software
@@ -67,8 +68,6 @@ In this section the simplest example of compiling with GCC and without MPI is pr
     -DH5_LIBRARY=/home/bakerb25/C/hdf5-1.10.1_intel/lib/libhdf5.so \
     -DXML2_INCLUDE_DIR=/usr/include/libxml2 \
     -DXML2_LIBRARY=/usr/lib/x86_64-linux-gnu/libxml2.so \
-    -DINIPARSER_INCLUDE_DIR=/home/bakerb25/C/iniparser/src \
-    -DINIPARSER_LIBRARY=/home/bakerb25/C/iniparser/libiniparser.so.1 \
     -DADVISOR_INCLUDE_DIR=/opt/intel/advisor/include
 
 ### MPI and Configuring With GNU Compilers
@@ -109,9 +108,7 @@ In this section OpenMPI is introduced to the build.  It is important to observed
     -DH5_C_INCLUDE_DIR=/home/bakerb25/C/hdf5-1.10.1_intel/include \
     -DH5_LIBRARY=/home/bakerb25/C/hdf5-1.10.1_intel/lib/libhdf5.so \
     -DXML2_INCLUDE_DIR=/usr/include/libxml2 \
-    -DXML2_LIBRARY=/usr/lib/x86_64-linux-gnu/libxml2.so \
-    -DINIPARSER_INCLUDE_DIR=/home/bakerb25/C/iniparser/src \
-    -DINIPARSER_LIBRARY=/home/bakerb25/C/iniparser/libiniparser.so.1
+    -DXML2_LIBRARY=/usr/lib/x86_64-linux-gnu/libxml2.so
 
 ### Configuring With the Intel Compilers
 
@@ -153,12 +150,8 @@ In this section an example configuration script using the Intel compiler suite i
     -DMPI_Fortran_LIBRARIES="/opt/intel/impi/2018.0.128/lib64/libmpifort.so" \
     -DH5_C_INCLUDE_DIR=/home/bakerb25/C/hdf5-1.10.1_intel/include \
     -DH5_LIBRARY=/home/bakerb25/C/hdf5-1.10.1_intel/lib/libhdf5.so \
-    -DSACIO_INCLUDE_DIR=/home/bakerb25/C/sacio/include \
-    -DSACIO_LIBRARY=/home/bakerb25/C/sacio/lib/libsacio_shared.so \
     -DXML2_INCLUDE_DIR=/usr/include/libxml2 \
     -DXML2_LIBRARY=/usr/lib/x86_64-linux-gnu/libxml2.so \
-    -DINIPARSER_INCLUDE_DIR=/home/bakerb25/C/iniparser/src \
-    -DINIPARSER_LIBRARY=/home/bakerb25/C/iniparser/libiniparser.so.1 \
     -DADVISOR_INCLUDE_DIR=/opt/intel/advisor/include
 
 ## Building
