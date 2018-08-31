@@ -9,12 +9,12 @@ After installing xcloc and setting the LD\_LIBRARY\_PATH in the bashrc, e.g,.
     LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:/path/to/xcloc/lib
     export LD_LIBRARY_PATH
 
-At the moment there is no setup.py.  To use the Python modules from any directory it will also be necessary to add 
+At the moment there is no setup.py.  To use the Python modules from any directory it will also be necessary to update the PYTHONPATH by adding 
 
     PYTHONPATH=${PYTHONPATH}:/path/to/xcloc/python
     export PYTHONPATH
 
-to a bashrc.  At this point one should now be ready to use the Python bindings.
+to the bashrc.  At this point one should now be ready to use the Python bindings.
 
 TODO: There is currently no setup.py!  
 
