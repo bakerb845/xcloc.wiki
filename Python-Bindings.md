@@ -2,7 +2,24 @@
 
 Python3 bindings are available to interface to the xcloc library.  Unless the library path is explicitly specified then it is important to understand that Python will scrape the system's load library path, LD\_LIBRARY\_PATH, in attempt to find the xcloc shared library.  After the library is obtained a [ctypes](https://docs.python.org/3/library/ctypes.html) interface is used to directly call xcloc. 
 
-## Getting Started
+## Prerequisites
+
+The following items are required to use the Python interface.
+
+1. [Python 3.x](https://www.python.org/downloads/)
+2. [ctypes](https://docs.python.org/3/library/ctypes.html)
+3. [SciPy](https://www.scipy.org/) with a fully functioning [NumPy](http://www.numpy.org/).
+
+If the parallel bindings are to be used it will also be required to have 
+
+1. [mpi4fpy](https://mpi4py.readthedocs.io/en/stable/)
+
+The following libraries are recommended but not required
+
+1. [matplotlib](https://matplotlib.org/) for plotting in Python.
+2. [fteik](https://github.com/bakerb845/fteik) for computation of travel times in heterogeneous media.
+
+## Setting Up Your Environment
 
 After installing xcloc and setting the LD\_LIBRARY\_PATH in the bashrc, e.g,.
 
