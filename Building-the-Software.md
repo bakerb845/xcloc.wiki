@@ -144,9 +144,9 @@ In this section an example configuration script using the Intel compiler suite i
     -DIPP_INCLUDE_DIR=/opt/intel/ipp/include \
     -DIPP_LIBRARY="${IPP_LIB_ROOT}/libipps.so;${IPP_LIB_ROOT}/libippvm.so;${IPP_LIB_ROOT}/libippcore.so" \
     -DMPI_C_INCLUDE_PATH=/opt/intel/impi/2018.0.128/include64 \
-    -DMPI_C_LIBRARIES="/opt/intel/impi/2018.0.128/lib64/libmpi.so" \
+    -DMPI_C_LIBRARIES=/opt/intel/impi/2018.0.128/lib64/libmpi.so \
     -DMPI_Fortran_INCLUDE_PATH=/opt/intel/impi/2018.1.163/include64 \
-    -DMPI_Fortran_LIBRARIES="/opt/intel/impi/2018.0.128/lib64/libmpifort.so" \
+    -DMPI_Fortran_LIBRARIES=/opt/intel/impi/2018.0.128/lib64/libmpifort.so \
     -DH5_C_INCLUDE_DIR=/home/bakerb25/C/hdf5-1.10.1_intel/include \
     -DH5_LIBRARY=/home/bakerb25/C/hdf5-1.10.1_intel/lib/libhdf5.so \
     -DXML2_INCLUDE_DIR=/usr/include/libxml2 \
