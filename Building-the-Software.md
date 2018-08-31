@@ -100,10 +100,10 @@ In this section OpenMPI is introduced to the build.  It is important to observed
     -DMKL_LIBRARY="-Wl,--start-group ${MKL_LIB_ROOT}/libmkl_gf_lp64.a ${MKL_LIB_ROOT}/libmkl_sequential.a ${MKL_LIB_ROOT}/libmkl_core.a -Wl,--end-group" \
     -DIPP_INCLUDE_DIR=/opt/intel/ipp/include \
     -DIPP_LIBRARY="${IPP_LIB_ROOT}/libipps.so;${IPP_LIB_ROOT}/libippvm.so;${IPP_LIB_ROOT}/libippcore.so" \
-    -DMPI_C_INCLUDE_PATH=/opt/intel/impi/2018.0.128/include64 \
-    -DMPI_Fortran_INCLUDE_PATH=/home/bakerb25/C/openmpi-3.0.2/lib/ \
-    -DMPI_C_LIBRARIES="/home/bakerb25/C/openmpi-3.0.2/lib//libmpi.so" \
-    -DMPI_Fortran_LIBRARIES="/home/bakerb25/C/openmpi-3.0.2/lib/libmpi_usempif08.so" \
+    -DMPI_C_INCLUDE_PATH=/home/bakerb25/C/openmpi-3.0.2/include \
+    -DMPI_Fortran_INCLUDE_PATH=/home/bakerb25/C/openmpi-3.0.2/lib \
+    -DMPI_C_LIBRARIES=/home/bakerb25/C/openmpi-3.0.2/lib/libmpi.so \
+    -DMPI_Fortran_LIBRARIES=/home/bakerb25/C/openmpi-3.0.2/lib/libmpi_usempif08.so \
     -DH5_C_INCLUDE_DIR=/home/bakerb25/C/hdf5-1.10.1_intel/include \
     -DH5_LIBRARY=/home/bakerb25/C/hdf5-1.10.1_intel/lib/libhdf5.so \
     -DXML2_INCLUDE_DIR=/usr/include/libxml2 \
