@@ -12,7 +12,7 @@ The following items are required to use the Python interface.
 
 If the parallel bindings are to be used it will also be required to have 
 
-1. [mpi4fpy](https://mpi4py.readthedocs.io/en/stable/)
+1. [mpi4fpy](https://mpi4py.readthedocs.io/en/stable/) which allows MPI to call Python.
 
 The following libraries are recommended but not required
 
